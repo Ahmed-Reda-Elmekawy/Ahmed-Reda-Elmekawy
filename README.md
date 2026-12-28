@@ -35,12 +35,16 @@ I'm an experienced **Odoo developer** and technical instructor, currently engine
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 
+**Odoo development:** Odoo 19 Enterprise add-on/module development & customisation · Odoo ORM · XML/QWeb · functional testing · REST APIs · GraphQL
+
 **Modern Frontend**
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+JavaScript · HTML5 · CSS3 · Bootstrap · jQuery · Angular · Vue.js · React Native · Dart · Flutter · PWA · Electron · Zustand · Zod · Google Maps API
 
 **Databases & ORM**
 
@@ -49,12 +53,18 @@ I'm an experienced **Odoo developer** and technical instructor, currently engine
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 
+SQL · MongoDB · Redis
+
 **DevOps & Tools**
 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
+
+GitHub Actions · Shell/Bash · AWS · Kubernetes · OpenShift · Terraform (HCL) · Jenkins · Apache · Nginx · Selenium · unit testing
+
+**Also from my public projects:** Node.js · WebSockets · Java · PHP · Laravel · WordPress · Ruby on Rails · C · C++ · XML · Sass
 
 ---
 
