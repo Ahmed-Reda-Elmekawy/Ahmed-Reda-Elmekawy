@@ -17,7 +17,7 @@ Building scalable enterprise ERPs & full-stack systems.
 
 ## About Me
 
-I'm an experienced **Odoo developer** and technical instructor, currently engineering enterprise ERP systems at **Samtia** (Remote, Saudi Arabia). Formerly an Odoo Developer at Laplace Software, an ITI graduate, and a former Technical Instructor at DotPy (DEPI – MCIT).
+I'm an experienced **Odoo developer** and technical instructor, currently engineering enterprise ERP systems at **Samtia** (Remote, Saudi Arabia). Formerly an Odoo Developer at Laplace Software, an ITI graduate, and a Technical Instructor at DEPI (MCIT).
 
 - 🏢 Currently building enterprise Odoo ERP solutions for Saudi enterprise clients
 - 🎓 Master's Researcher at Mansoura University — AI Techniques in Education
@@ -73,16 +73,16 @@ I'm an experienced **Odoo developer** and technical instructor, currently engine
 
 ## Experience
 
-**Software Engineer & Odoo Developer** · Samtia *(Remote, Saudi Arabia)* — 2026 – Present
+**Software Engineer & Odoo Developer** · Samtia *(Remote, Saudi Arabia)* — Sep 2026 – Present
 Architecting enterprise Odoo ERP solutions and automated business workflows for Saudi enterprise clients.
 
-**Software Engineer – Odoo Developer** · Laplace Software *(Remote)* — Jun 2024 – Present
+**Software Engineer – Odoo Developer** · Laplace Software *(Remote)* — Jul 2024 – Aug 2026
 Engineered Access Management, Biometric Time Attendance, Visitor Management, and Secretary automation modules.
 
 **Freelance Software Engineer** · Direct Clients — Jul 2024 – Present
 Delivered custom web apps, database architectures, and business workflows in Python, Django, and Odoo.
 
-**Technical Instructor** · DotPy, Digital Egypt Pioneers Initiative (DEPI – MCIT) — Jul 2024– Aug 2025
+**Technical Instructor** · Digital Egypt Pioneers Initiative (DEPI – MCIT) — Jun 2024 – Present
 Instructor for the Front-End Developer track; mentored cohorts in React, JavaScript, HTML5/CSS3, and Git.
 
 **Full-Stack Developer** · AD-Foundation *(Remote, Saudi Arabia)* — Jun 2024 – Sep 2024
