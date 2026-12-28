@@ -35,16 +35,16 @@ I'm an experienced **Odoo developer** and technical instructor, currently engine
 ![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 
-**Odoo development:** Odoo 19 Enterprise add-on/module development & customisation · Odoo ORM · XML/QWeb · functional testing · REST APIs · GraphQL
+**Odoo development:** Odoo 19 Enterprise add-on/module development & customisation · Odoo ORM · XML/QWeb · functional testing · REST APIs
 
-**Modern Frontend**
+**Modern Frontend & Mobile**
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-JavaScript · HTML5 · CSS3 · Bootstrap · jQuery · Angular · Vue.js · React Native · Dart · Flutter · PWA · Electron · Zustand · Zod · Google Maps API
+JavaScript · HTML5 · CSS3 · Bootstrap · jQuery · Dart · Flutter · Zustand · Zod · Google Maps API
 
 **Databases & ORM**
 
@@ -53,7 +53,7 @@ JavaScript · HTML5 · CSS3 · Bootstrap · jQuery · Angular · Vue.js · React
 ![SQLite](https://img.shields.io/badge/SQLite-07405E?style=flat-square&logo=sqlite&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 
-SQL · MongoDB · Redis
+SQL
 
 **DevOps & Tools**
 
@@ -62,22 +62,65 @@ SQL · MongoDB · Redis
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-635BFF?style=flat-square&logo=stripe&logoColor=white)
 
-GitHub Actions · Shell/Bash · AWS · Kubernetes · OpenShift · Terraform (HCL) · Jenkins · Apache · Nginx · Selenium · unit testing
-
-**Also from my public projects:** Node.js · WebSockets · Java · PHP · Laravel · WordPress · Ruby on Rails · C · C++ · XML · Sass
+GitHub Actions · Shell/Bash
 
 ---
 
 ## Featured Projects
 
+### Enterprise & ERP
+
 | Project | Description | Stack |
 |---|---|---|
 | **Access Management & Biometric Attendance** | Enterprise attendance engine syncing with physical biometric devices for real-time punches, multi-shift scheduling, and overtime calculation inside Odoo. | `Odoo` `Python` `Biometrics` `PostgreSQL` |
 | **Visitor Management & Secretary App** | Automated front-desk workflows — visitor check-in kiosks, digital badge printing, security logging, and executive scheduling dispatch. | `Odoo` `Python` `QWeb` |
-| **[Student Management System (SMS)](https://github.com/Ahmed-Reda-Elmekawy)** | Full academic lifecycle module: admissions, class rosters, curriculum tracks, grading, and tuition installment tracking. | `Odoo` `Python` `PostgreSQL` `QWeb` |
-| **[Food Ordering Commerce Platform](https://github.com/Ahmed-Reda-Elmekawy)** | Full-stack ordering app with cart state management, Stripe checkout, and a Prisma-modeled PostgreSQL schema. | `Next.js` `React` `Prisma` `Stripe` |
-| **[Ma'akool Web Platform](https://github.com/Ahmed-Reda-Elmekawy)** | ITI graduation project — a full-stack meal distribution platform with a Django REST backend and React frontend. | `Django` `React` `PostgreSQL` `REST` |
-| **[Crowd-Funding Django App](https://github.com/Ahmed-Reda-Elmekawy)** | Web app with custom auth, project creation with search/filtering, and donation tracking. | `Django` `Python` `Auth` |
+| **Student Management System (SMS)** | Full academic lifecycle module: admissions, class rosters, curriculum tracks, grading, and tuition installment tracking. | `Odoo` `Python` `PostgreSQL` `QWeb` |
+
+Public Odoo work:
+
+- **[odoo_addons_inv_qty_adjust](https://github.com/Ahmed-Reda-Elmekawy/odoo_addons_inv_qty_adjust)** — Odoo inventory quantity-adjustment add-on.
+- **[addons_inv_qty_adjust](https://github.com/Ahmed-Reda-Elmekawy/addons_inv_qty_adjust)** — Inventory quantity-adjustment add-on.
+- **[odoo17](https://github.com/Ahmed-Reda-Elmekawy/odoo17)** — Odoo 17 work.
+- **[Odoo_Labs_ITI](https://github.com/Ahmed-Reda-Elmekawy/Odoo_Labs_ITI)** — Odoo labs from ITI training.
+
+### 📱 Flutter & Dart
+
+- **[flutter_task6_creativa](https://github.com/Ahmed-Reda-Elmekawy/flutter_task6_creativa)** — Flutter project (Creativa task 6).
+- **[flutter_task5_creativa](https://github.com/Ahmed-Reda-Elmekawy/flutter_task5_creativa)** — Flutter project (Creativa task 5).
+- **[flutter_task4_creativa](https://github.com/Ahmed-Reda-Elmekawy/flutter_task4_creativa)** — Flutter project (Creativa task 4).
+- **[flutter_poc](https://github.com/Ahmed-Reda-Elmekawy/flutter_poc)** — Flutter proof of concept.
+- **[habit_tracker](https://github.com/Ahmed-Reda-Elmekawy/habit_tracker)** — Habit-tracker app built with Flutter.
+- **[flutter_poc_login](https://github.com/Ahmed-Reda-Elmekawy/flutter_poc_login)** — Flutter login proof of concept.
+- **[flutter_creativa_course](https://github.com/Ahmed-Reda-Elmekawy/flutter_creativa_course)** — Flutter course project (Creativa).
+
+### 🌐 Web & Full-Stack
+
+- **[food-ordering-app](https://github.com/Ahmed-Reda-Elmekawy/food-ordering-app)** — Food-ordering commerce platform with cart state, Stripe checkout, and Prisma/PostgreSQL (`Next.js` `React` `TypeScript`).
+- **[ITI_Graduation_Project_fast-food-admin](https://github.com/Ahmed-Reda-Elmekawy/ITI_Graduation_Project_fast-food-admin)** — ITI graduation project: fast-food admin dashboard.
+- **[ITI_Django_Project_Crowd_Funding](https://github.com/Ahmed-Reda-Elmekawy/ITI_Django_Project_Crowd_Funding)** — Crowd-funding web app with auth, project search/filtering, and donation tracking (`Django`).
+- **[S4-Client](https://github.com/Ahmed-Reda-Elmekawy/S4-Client)** — Client-side web application.
+- **[S4](https://github.com/Ahmed-Reda-Elmekawy/S4)** — Web application project.
+- **[PIZZA_Bootstrap_Project_ITI](https://github.com/Ahmed-Reda-Elmekawy/PIZZA_Bootstrap_Project_ITI)** — Pizza website built with Bootstrap (ITI project).
+- **[Portfolio-Website_React_Task_ITI](https://github.com/Ahmed-Reda-Elmekawy/Portfolio-Website_React_Task_ITI)** — Portfolio website built with React (ITI task).
+- **[Product_APP_React_Task_ITI](https://github.com/Ahmed-Reda-Elmekawy/Product_APP_React_Task_ITI)** — Product app built with React (ITI task).
+- **[TO_DO_React_Task_ITI](https://github.com/Ahmed-Reda-Elmekawy/TO_DO_React_Task_ITI)** — To-do app built with React (ITI task).
+- **[ITI_Flask_MVT_Labs_jumia_App](https://github.com/Ahmed-Reda-Elmekawy/ITI_Flask_MVT_Labs_jumia_App)** — Flask MVT labs: Jumia-style app.
+- **[ITI_Flask_Labs_Amazon_App](https://github.com/Ahmed-Reda-Elmekawy/ITI_Flask_Labs_Amazon_App)** — Flask labs: Amazon-style app.
+
+### 🤖 AI & Python
+
+- **[CodeGenOpt](https://github.com/Ahmed-Reda-Elmekawy/CodeGenOpt)** — Optimising LLM code generation with test-time compute (`Python`).
+
+<details>
+<summary><strong>🧪 More Public Labs & Coursework</strong></summary>
+
+- **[SQL_Labs_ITI](https://github.com/Ahmed-Reda-Elmekawy/SQL_Labs_ITI)** — SQL labs (ITI).
+- **[JavaScript_Labs_ITI](https://github.com/Ahmed-Reda-Elmekawy/JavaScript_Labs_ITI)** — JavaScript labs (ITI).
+- **[HTML_CSS_Task_ITI](https://github.com/Ahmed-Reda-Elmekawy/HTML_CSS_Task_ITI)** — HTML/CSS task (ITI).
+- **[JQuery_Labs_ITI](https://github.com/Ahmed-Reda-Elmekawy/JQuery_Labs_ITI)** — jQuery labs (ITI).
+- **[DBMS_Shell_Script_Project_ITI](https://github.com/Ahmed-Reda-Elmekawy/DBMS_Shell_Script_Project_ITI)** — DBMS built with shell scripting (ITI project).
+
+</details>
 
 ---
 
